@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3770-largest-prime-from-consecutive-prime-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3770-largest-prime-from-consecutive-prime-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Two Pointers
 |  |
@@ -722,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2427-number-of-common-factors](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2427-number-of-common-factors) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3770-largest-prime-from-consecutive-prime-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
 ## Recursion
 |  |
 | ------- |
