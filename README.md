@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0478-generate-random-point-in-a-circle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0478-generate-random-point-in-a-circle) |
 | [0728-self-dividing-numbers](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0728-self-dividing-numbers) |
 | [0812-largest-triangle-area](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0812-largest-triangle-area) |
 | [1201-ugly-number-iii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1201-ugly-number-iii) |
@@ -775,6 +776,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0478-generate-random-point-in-a-circle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0478-generate-random-point-in-a-circle) |
 | [0812-largest-triangle-area](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0812-largest-triangle-area) |
 ## Monotonic Queue
 |  |
@@ -806,4 +808,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Rejection Sampling
+|  |
+| ------- |
+| [0478-generate-random-point-in-a-circle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0478-generate-random-point-in-a-circle) |
+## Randomized
+|  |
+| ------- |
+| [0478-generate-random-point-in-a-circle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0478-generate-random-point-in-a-circle) |
 <!---LeetCode Topics End-->
