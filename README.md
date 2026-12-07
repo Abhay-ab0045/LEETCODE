@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4054-count-shadow-pairs-i](https://github.com/Abhay-ab0045/LEETCODE/tree/master/4054-count-shadow-pairs-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -426,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [4054-count-shadow-pairs-i](https://github.com/Abhay-ab0045/LEETCODE/tree/master/4054-count-shadow-pairs-i) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -615,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [4054-count-shadow-pairs-i](https://github.com/Abhay-ab0045/LEETCODE/tree/master/4054-count-shadow-pairs-i) |
 ## Polygons
 |  |
 | ------- |
