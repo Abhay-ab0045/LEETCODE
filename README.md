@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2747-count-zero-request-servers](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2747-count-zero-request-servers) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2427-number-of-common-factors](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2469-convert-the-temperature) |
 | [2485-find-the-pivot-integer](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2485-find-the-pivot-integer) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3024-type-of-triangle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3024-type-of-triangle) |
 | [3100-water-bottles-ii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3100-water-bottles-ii) |
@@ -523,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
