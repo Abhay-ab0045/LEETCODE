@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2317-maximum-xor-after-operations](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2317-maximum-xor-after-operations) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2747-count-zero-request-servers](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2747-count-zero-request-servers) |
@@ -710,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [3100-water-bottles-ii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3100-water-bottles-ii) |
 | [3360-stone-removal-game](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
