@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2062-count-vowel-substrings-of-a-string](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
+| [2351-first-letter-to-appear-twice](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2747-count-zero-request-servers](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2747-count-zero-request-servers) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2351-first-letter-to-appear-twice](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -639,6 +641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1486-xor-operation-in-an-array) |
 | [1763-longest-nice-substring](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1763-longest-nice-substring) |
 | [2317-maximum-xor-after-operations](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2317-maximum-xor-after-operations) |
+| [2351-first-letter-to-appear-twice](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Design
@@ -723,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2351-first-letter-to-appear-twice](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2423-remove-letter-to-equalize-frequency) |
 ## Simulation
 |  |
