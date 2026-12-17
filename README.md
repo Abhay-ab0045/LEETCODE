@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -725,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Quickselect
 |  |
 | ------- |
