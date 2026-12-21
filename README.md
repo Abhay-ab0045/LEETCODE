@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2317-maximum-xor-after-operations](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2317-maximum-xor-after-operations) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2432-the-employee-that-worked-on-the-longest-task](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2432-the-employee-that-worked-on-the-longest-task) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2744-find-maximum-number-of-string-pairs) |
