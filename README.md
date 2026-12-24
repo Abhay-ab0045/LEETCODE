@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0096-unique-binary-search-trees) |
 | [0168-excel-sheet-column-title](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -931,4 +932,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3076-shortest-uncommon-substring-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3076-shortest-uncommon-substring-in-an-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
