@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3076-shortest-uncommon-substring-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3076-shortest-uncommon-substring-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -568,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Bracket Sequences
 |  |
@@ -798,6 +801,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3100-water-bottles-ii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3100-water-bottles-ii) |
 | [3360-stone-removal-game](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Binary Indexed Tree
 |  |
 | ------- |
