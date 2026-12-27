@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3024-type-of-triangle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3024-type-of-triangle) |
+| [3099-harshad-number](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3099-harshad-number) |
 | [3100-water-bottles-ii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3100-water-bottles-ii) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3360-stone-removal-game](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3360-stone-removal-game) |
