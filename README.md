@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2469-convert-the-temperature) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2485-find-the-pivot-integer](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2485-find-the-pivot-integer) |
+| [2523-closest-prime-numbers-in-range](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2523-closest-prime-numbers-in-range) |
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3024-type-of-triangle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3024-type-of-triangle) |
@@ -892,6 +893,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2427-number-of-common-factors) |
+| [2523-closest-prime-numbers-in-range](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2523-closest-prime-numbers-in-range) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3770-largest-prime-from-consecutive-prime-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3770-largest-prime-from-consecutive-prime-sum) |
@@ -960,4 +962,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2523-closest-prime-numbers-in-range) |
+## Sieve Theory
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2523-closest-prime-numbers-in-range) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2523-closest-prime-numbers-in-range) |
 <!---LeetCode Topics End-->
