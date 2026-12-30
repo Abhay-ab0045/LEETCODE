@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1051-height-checker) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1267-count-servers-that-communicate) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0788-rotated-digits](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0788-rotated-digits) |
 | [0812-largest-triangle-area](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0812-largest-triangle-area) |
 | [1201-ugly-number-iii](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1201-ugly-number-iii) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1486-xor-operation-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1486-xor-operation-in-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1688-count-of-matches-in-tournament](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
@@ -813,6 +815,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/Abhay-ab0045/LEETCODE/tree/master/0682-baseball-game) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1688-count-of-matches-in-tournament](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Abhay-ab0045/LEETCODE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
