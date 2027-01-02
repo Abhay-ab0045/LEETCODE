@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3606-coupon-code-validator](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3606-coupon-code-validator) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3643-flip-square-submatrix-vertically) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3665-twisted-mirror-path-count) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3076-shortest-uncommon-substring-in-an-array](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3076-shortest-uncommon-substring-in-an-array) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3606-coupon-code-validator](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3606-coupon-code-validator) |
 | [3842-toggle-light-bulbs](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3110-score-of-a-string](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3110-score-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3606-coupon-code-validator](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3606-coupon-code-validator) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3894-traffic-signal-color) |
@@ -596,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Abhay-ab0045/LEETCODE/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3024-type-of-triangle](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3024-type-of-triangle) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3606-coupon-code-validator](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3606-coupon-code-validator) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/Abhay-ab0045/LEETCODE/tree/master/3842-toggle-light-bulbs) |
